@@ -1,5 +1,5 @@
 {
-  "took" : 62,
+  "took" : 18,
   "timed_out" : false,
   "_shards" : {
     "total" : 1,
@@ -9,11 +9,58 @@
   },
   "hits" : {
     "total" : {
-      "value" : 5,
+      "value" : 10,
       "relation" : "eq"
     },
     "max_score" : 1.0,
     "hits" : [
+      {
+        "_index" : "lab-logs-2026.12.21",
+        "_id" : "3avZmKIBTSz5kvW_wJo_",
+        "_score" : 1.0,
+        "_source" : {
+          "service" : "auth",
+          "@timestamp" : "2026-12-21T10:00:05.000Z",
+          "message" : "login failed for [EMAIL] password=[REDACTED]",
+          "level" : "ERROR",
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "@version" : "1"
+        }
+      },
+      {
+        "_index" : "lab-logs-2026.12.21",
+        "_id" : "3qvZmKIBTSz5kvW_wJpB",
+        "_score" : 1.0,
+        "_source" : {
+          "@timestamp" : "2026-12-21T13:45:36.903291847Z",
+          "message" : "{\"level\":\"error\",\"password\":\"[REDACTED]\",",
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "tags" : [
+            "_jsonparsefailure"
+          ],
+          "@version" : "1"
+        }
+      },
+      {
+        "_index" : "lab-logs-2026.12.21",
+        "_id" : "36vZmKIBTSz5kvW_wJpC",
+        "_score" : 1.0,
+        "_source" : {
+          "@timestamp" : "2026-12-21T13:45:36.904513939Z",
+          "message" : "this line matches no format at all",
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "tags" : [
+            "_grokparsefailure"
+          ],
+          "@version" : "1"
+        }
+      },
       {
         "_index" : "lab-logs-2026.12.21",
         "_id" : "2at-mKIBTSz5kvW_z5oT",
@@ -63,6 +110,21 @@
       },
       {
         "_index" : "lab-logs-2026.12.21",
+        "_id" : "26vZmKIBTSz5kvW_wJo-",
+        "_score" : 1.0,
+        "_source" : {
+          "service" : "auth",
+          "@timestamp" : "2026-12-21T10:00:10.000Z",
+          "message" : "sent Bearer [REDACTED]",
+          "level" : "WARN",
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "@version" : "1"
+        }
+      },
+      {
+        "_index" : "lab-logs-2026.12.21",
         "_id" : "16t-mKIBTSz5kvW_z5oT",
         "_score" : 1.0,
         "_source" : {
@@ -79,6 +141,23 @@
       {
         "_index" : "lab-logs-2026.12.21",
         "_id" : "2Kt-mKIBTSz5kvW_z5oT",
+        "_score" : 1.0,
+        "_source" : {
+          "service" : "api",
+          "@timestamp" : "2026-12-21T10:00:00.000Z",
+          "path" : "/orders",
+          "level" : "INFO",
+          "message" : "order created",
+          "status" : 200,
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "@version" : "1"
+        }
+      },
+      {
+        "_index" : "lab-logs-2026.12.21",
+        "_id" : "3KvZmKIBTSz5kvW_wJo_",
         "_score" : 1.0,
         "_source" : {
           "service" : "api",
