@@ -1,0 +1,28 @@
+Mon Dec 21 10:47:47 AM WAT 2026
+NAME                IMAGE                                                  COMMAND                  SERVICE         CREATED         STATUS                   PORTS
+elk-elasticsearch   docker.elastic.co/elasticsearch/elasticsearch:8.17.0   "/bin/tini -- /usr/l…"   elasticsearch   3 minutes ago   Up 3 minutes (healthy)   0.0.0.0:9200->9200/tcp, [::]:9200->9200/tcp, 9300/tcp
+elk-kibana          docker.elastic.co/kibana/kibana:8.17.0                 "/bin/tini -- /usr/l…"   kibana          3 minutes ago   Up 2 minutes             0.0.0.0:5601->5601/tcp, [::]:5601->5601/tcp
+--- HEALTH ---
+{
+  "cluster_name" : "docker-cluster",
+  "status" : "green",
+  "timed_out" : false,
+  "number_of_nodes" : 1,
+  "number_of_data_nodes" : 1,
+  "active_primary_shards" : 26,
+  "active_shards" : 26,
+  "relocating_shards" : 0,
+  "initializing_shards" : 0,
+  "unassigned_shards" : 0,
+  "unassigned_primary_shards" : 0,
+  "delayed_unassigned_shards" : 0,
+  "number_of_pending_tasks" : 0,
+  "number_of_in_flight_fetch" : 0,
+  "task_max_waiting_in_queue_millis" : 0,
+  "active_shards_percent_as_number" : 100.0
+}
+--- STATS ---
+CONTAINER ID   NAME                CPU %     MEM USAGE / LIMIT    MEM %     NET I/O           BLOCK I/O         PIDS
+e09d555cca58   elk-kibana          14.06%    612.4MiB / 15.5GiB   3.86%     1.74MB / 4.47MB   13.3MB / 8.19kB   12
+b9d783fc3b56   elk-elasticsearch   110.01%   1.491GiB / 15.5GiB   9.62%     4.39MB / 1.47MB   18.6MB / 14.1MB   119
+adebedbe6e3b   stock-postgres      0.00%     17.13MiB / 15.5GiB   0.11%     5.91kB / 126B     0B / 32.8kB       6
