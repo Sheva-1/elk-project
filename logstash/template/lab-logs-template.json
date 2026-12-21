@@ -1,0 +1,19 @@
+{
+  "index_patterns": ["lab-logs-*"],
+  "priority": 500,
+  "template": {
+    "mappings": {
+      "properties": {
+        "@timestamp":  { "type": "date" },
+        "message":     { "type": "text" },
+        "level":       { "type": "keyword" },
+        "service":     { "type": "keyword" },
+        "path":        { "type": "keyword" },
+        "status":      { "type": "integer", "ignore_malformed": true },
+        "environment": { "type": "keyword" },
+        "project":     { "type": "keyword" },
+        "tags":        { "type": "keyword" }
+      }
+    }
+  }
+}

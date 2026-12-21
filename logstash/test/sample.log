@@ -1,0 +1,6 @@
+{"timestamp":"2026-12-21T10:00:00Z","level":"info","service":"api","status":"200","path":"/orders","message":"order created"}
+2026-12-21T10:00:05Z ERROR auth login failed for jane@example.com password=Fake123
+{"timestamp":"2026-12-21T10:00:10Z","level":"warn","service":"auth","email":"john@example.com","token":"abc123","message":"sent Bearer abc.def.ghi"}
+{"timestamp":"2026-12-21T10:00:15Z","level":"info","service":"api","path":"/health","status":200,"message":"ok"}
+{"level":"error","password":"Fake456",
+this line matches no format at all

@@ -1,0 +1,98 @@
+{
+  "took" : 62,
+  "timed_out" : false,
+  "_shards" : {
+    "total" : 1,
+    "successful" : 1,
+    "skipped" : 0,
+    "failed" : 0
+  },
+  "hits" : {
+    "total" : {
+      "value" : 5,
+      "relation" : "eq"
+    },
+    "max_score" : 1.0,
+    "hits" : [
+      {
+        "_index" : "lab-logs-2026.12.21",
+        "_id" : "2at-mKIBTSz5kvW_z5oT",
+        "_score" : 1.0,
+        "_source" : {
+          "@timestamp" : "2026-12-21T12:06:16.729213704Z",
+          "message" : "this line matches no format at all",
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "tags" : [
+            "_grokparsefailure"
+          ],
+          "@version" : "1"
+        }
+      },
+      {
+        "_index" : "lab-logs-2026.12.21",
+        "_id" : "1qt-mKIBTSz5kvW_z5oT",
+        "_score" : 1.0,
+        "_source" : {
+          "@timestamp" : "2026-12-21T12:06:16.728920924Z",
+          "message" : "{\"level\":\"error\",\"password\":\"[REDACTED]\",",
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "tags" : [
+            "_jsonparsefailure"
+          ],
+          "@version" : "1"
+        }
+      },
+      {
+        "_index" : "lab-logs-2026.12.21",
+        "_id" : "2qt-mKIBTSz5kvW_z5oT",
+        "_score" : 1.0,
+        "_source" : {
+          "service" : "auth",
+          "@timestamp" : "2026-12-21T10:00:10.000Z",
+          "message" : "sent Bearer [REDACTED]",
+          "level" : "WARN",
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "@version" : "1"
+        }
+      },
+      {
+        "_index" : "lab-logs-2026.12.21",
+        "_id" : "16t-mKIBTSz5kvW_z5oT",
+        "_score" : 1.0,
+        "_source" : {
+          "service" : "auth",
+          "@timestamp" : "2026-12-21T10:00:05.000Z",
+          "message" : "login failed for [EMAIL] password=[REDACTED]",
+          "level" : "ERROR",
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "@version" : "1"
+        }
+      },
+      {
+        "_index" : "lab-logs-2026.12.21",
+        "_id" : "2Kt-mKIBTSz5kvW_z5oT",
+        "_score" : 1.0,
+        "_source" : {
+          "service" : "api",
+          "@timestamp" : "2026-12-21T10:00:00.000Z",
+          "path" : "/orders",
+          "level" : "INFO",
+          "message" : "order created",
+          "status" : 200,
+          "environment" : "lab",
+          "project" : "elk-lab",
+          "event" : { },
+          "@version" : "1"
+        }
+      }
+    ]
+  }
+}
